@@ -5,7 +5,7 @@
     "customDomain": "longyidelaw.abrdns.com",
     "heroImage": "assets/img/hero-hall.webp",
     "spaceImage": "assets/img/space-boardroom.webp",
-    "googleVerification": "",
+    "googleVerification": "6AubUWbxOaZ_Cef50aBMVGUhfkBNkNWt_Lu7HoJ8dDw",
     "bingVerification": "",
     "baiduVerification": "",
     "note": "当前已开启公开索引（production）用于 Bing / Google 搜索收录测试；将来切换为阿里云正式备案域名时，只需修改 url 与 customDomain 一键重建即可。"
