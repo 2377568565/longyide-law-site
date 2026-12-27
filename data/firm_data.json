@@ -1,12 +1,14 @@
 {
   "site": {
-    "mode": "preview",
-    "url": "https://www.longyidelaw.com",
+    "mode": "production",
+    "url": "https://longyidelaw.abrdns.com",
     "customDomain": "longyidelaw.abrdns.com",
     "heroImage": "assets/img/hero-hall.webp",
     "spaceImage": "assets/img/space-boardroom.webp",
+    "googleVerification": "",
+    "bingVerification": "",
     "baiduVerification": "",
-    "note": "当前为 preview 内部审稿模式（自动禁止搜索引擎误收测试页）；正式上线并完成 ICP 备案后将 mode 改为 production 即可自动启用全套百度/必应 SEO。"
+    "note": "当前已开启公开索引（production）用于 Bing / Google 搜索收录测试；将来切换为阿里云正式备案域名时，只需修改 url 与 customDomain 一键重建即可。"
   },
   "firm": {
     "name": "江苏隆亿德律师事务所",
