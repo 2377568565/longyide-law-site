@@ -1,0 +1,30 @@
+name: Sync Production Site to China Cloud Server
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  deploy-cn:
+    runs-on: ubuntu-latest
+    # 仅在仓库配置了国内服务器密钥（CN_SERVER_HOST）时自动运行，未配置前安全跳过不报错
+    if: ${{ vars.ENABLE_CN_DEPLOY == 'true' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build static site
+        run: python scripts/build.py
+      - name: Rsync dist to China Cloud Server
+        uses: burnett01/rsync-deployments@7.0.2
+        with:
+          switches: -avzr --delete
+          path: dist/
+          remote_path: ${{ secrets.CN_SERVER_DIR }}
+          remote_host: ${{ secrets.CN_SERVER_HOST }}
+          remote_user: ${{ secrets.CN_SERVER_USER }}
+          remote_key: ${{ secrets.CN_SERVER_SSH_KEY }}
