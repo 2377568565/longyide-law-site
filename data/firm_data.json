@@ -6,7 +6,7 @@
     "heroImage": "assets/img/hero-hall.webp",
     "spaceImage": "assets/img/space-boardroom.webp",
     "googleVerification": "6AubUWbxOaZ_Cef50aBMVGUhfkBNkNWt_Lu7HoJ8dDw",
-    "bingVerification": "",
+    "bingVerification": "A1087567F0AE28AE96A241011BC15DA5",
     "baiduVerification": "",
     "note": "当前已开启公开索引（production）用于 Bing / Google 搜索收录测试；将来切换为阿里云正式备案域名时，只需修改 url 与 customDomain 一键重建即可。"
   },
