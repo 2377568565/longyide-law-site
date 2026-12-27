@@ -2,6 +2,7 @@
   "site": {
     "mode": "preview",
     "url": "https://www.longyidelaw.com",
+    "customDomain": "longyidelaw.abrdns.com",
     "heroImage": "assets/img/hero-hall.webp",
     "spaceImage": "assets/img/space-boardroom.webp",
     "baiduVerification": "",

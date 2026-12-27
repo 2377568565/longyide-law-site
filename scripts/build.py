@@ -143,6 +143,12 @@ def build():
     with open(os.path.join(DIST_DIR, '.nojekyll'), 'w', encoding='utf-8') as f:
         f.write('')
 
+    # Write CNAME if customDomain is configured
+    custom_domain = site.get('customDomain', '').strip()
+    if custom_domain:
+        with open(os.path.join(DIST_DIR, 'CNAME'), 'w', encoding='utf-8') as f:
+            f.write(custom_domain + '\n')
+
     idx_size = os.path.getsize(os.path.join(DIST_DIR, 'index.html'))
     print(f"Build OK [mode={site.get('mode', 'preview')}] -> dist/index.html ({idx_size:,} bytes)")
 
